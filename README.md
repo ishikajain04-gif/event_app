@@ -1,4 +1,4 @@
-# mine_event
+# event_app
 
 A new Flutter project.
 
