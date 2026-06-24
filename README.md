@@ -1,17 +1,24 @@
-# event_app
+# Event App
 
-A new Flutter project.
+A Flutter Event Management Application.
 
-## Getting Started
+## Features
+- Browse events
+- View event schedules
+- Explore speaker profiles
+- Event registration
+- Modern responsive UI
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## Screens
+- Home Screen
+- Events Screen
+- Schedule Screen
+- Speaker Screen
+- Registration Screen
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Ishika Jain
